@@ -19,6 +19,7 @@ sudo apt install nemo-python python3-pymediainfo python3-exifread
 
 **Note: This might not be needed anymore.**
 **Check with HEIC files and downgrade if needed.**
+
 For supporting HEIC images as well (latest version of "exifread" has issues with HEIC files):
 ```
 sudo apt purge python3-exifread
